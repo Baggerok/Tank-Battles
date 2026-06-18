@@ -1,0 +1,45 @@
+#                                                                                                                                                      #
+#                    Tank Battle is a two-player arcade-style game where players control tanks and try to eliminate their opponent.                    #
+#                    The first player to win 5 rounds is declared the winner.                                                                          #
+#                                                                                                                                                      #
+#                    Make sure your terminal is fullscreen.                                                                                            #
+#                                                                                                                                                      # 
+#                                                                    Controls                                                                          #
+#                                                                                                                                                      #
+#                                         Player 1 (Red Tank)                       Player 2 (Blue Tank)                                               #
+#                                            Move: WASD                                Move: Arrow Keys                                                #
+#                                            Shoot: SPACE                              Shoot: ENTER                                                    #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                        Press ESC to open the pause menu;                                                             #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                   Game Rules                                                                         #
+#                                                                                                                                                      #
+#                                                  -Tanks are eliminated with a single hit;                                                            #
+#                                                                                                                                                      #
+#                                                  -The first player to win 5 rounds wins the game;                                                    #
+#                                                                                                                                                      #
+#                                                  -Tanks can randomly switch sides during gameplay;                                                   #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                     Press Shoot button to escape this menu                                                           #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
+#                                                                                                                                                      #
